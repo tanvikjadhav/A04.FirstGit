@@ -1,0 +1,3 @@
+Once this joke program is working, it will combine the following:
+  - In computing, a "byte" is a fundamental unit of digital data storage, typically consisting of 8 bits: https://en.wikipedia.org/wiki/Byte
+  - The humor comes from the pun on "byte" sounding like "bite," playing on the idea that robots consume data in bytes, while humans eat food in bites.
